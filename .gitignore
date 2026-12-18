@@ -1,0 +1,7 @@
+.venv/
+.ipynb_checkpoints/
+.webui_secret_key
+*.pyc
+__pycache__/
+flake.lock
+reset-sandbox
